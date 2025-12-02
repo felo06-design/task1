@@ -1,0 +1,128 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <title>Task 1</title>
+</head>
+
+<body>
+    <img src="Images/red-dead-redemption-2-grand-theft-auto-v-rockstar-games-video-game-others-e7c6227440d9e9263a2ebbbffc91be51.png"
+        alt="">
+    <h1>main heading</h1>
+    <br>
+    <h2>sub hrading</h2>
+
+    <br>
+    <p>This page includes all the required elements: headings, paragraphs, a styled table, and a full HTML <br> form
+        with all input types and attributes.</p>
+        <br>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Consectetur doloremque doloribus commodi placeat eaque
+        rerum ea recusandae nostrum? Qui corrupti doloribus accusantium quam illum id tempore nemo suscipit optio
+        soluta.</p>
+        <br>
+        <a href="google.com" target="_blank">Vist Google</a>
+        <br> <br> <br>
+    <h3>simple student table</h3>
+    <br>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>City</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Ali</td>
+                <td>22</td>
+                <td>Cairo</td>
+            </tr>
+            <tr>
+                <td>Mona</td>
+                <td>20</td>
+                <td>Alex</td>
+            </tr>
+            <tr>
+                <td>Hamada</td>
+                <td>27</td>
+                <td>Giza</td>
+            </tr>
+        </tbody>
+
+    </table>
+    <br>
+    <h2>FULL FORM TASK</h2>
+    <br>
+    <form>
+        <label for="full-name">Name: </label>
+        <input type="text" name="fname" id="full-name" placeholder="Enter your name " required>
+        <br> <br>
+        <label for="username">Username: </label>
+        <input type="text" name="uname" id="username" placeholder="Your username  " required>
+        <br> <br>
+        <label for="mail">Email: </label>
+        <input type="email" name="email" id="mail" placeholder="examle@mail.com" required>
+        <br> <br>
+        <label for="password">Password: </label>
+        <input type="password" name="pass" id="password"required>
+        <br> <br>
+        <label for="country">Country: </label>
+        <input type="text" name="cont" id="country"required value="Egypt" required>
+        <br> <br>
+        <label for="age">Age: </label>
+        <input type="tel" name="age" id="age" required>
+        <br> <br>
+        <label for="birth">Birthday: </label>
+        <input type="date" name="bdate" id="birth" required>
+        <br> <br>
+        <label for="file">Choose a file: </label>
+        <input type="file" name="file" id="file" required>
+        <br> <br>
+
+        <label for="city">Choose your city: </label>
+        <select name="goverment" id="city" required>
+            <option value="1">Cairo</option>
+            <option value="2">Alex</option>
+            <option value="3">Giza</option>
+        </select>
+        <br> <br>
+
+        <label for="fruit">Favorite fruit: </label>
+        <input type="search" name="favfruit" id="fruit" required list="list">
+        <datalist id="list">
+            <option>Apple</option>
+            <option>Banana</option>
+            <option>Orange</option>
+        </datalist>
+        <br> <br>
+
+        <label for="gender">Gender: </label>
+        <br>
+        <input type="radio" name="sex" id="gender" required > Male
+        <br>
+        <input type="radio" name="sex" id="gender" required > Female
+        <br> <br>
+         <label for="skill">Skills: </label>
+        <br>
+        <input type="checkbox" name="lang" id="skill" required value="HTML" > HTML
+        <br>
+        <input type="checkbox" name="lang" id="skill" required value="CSS"> CSS
+        <br>
+        <input type="checkbox" name="lang" id="skill" required value="Java Script"> JS
+        <br> <br>
+        <label for="bla">Disabled input: </label>
+        <input type="text" name="nothing" id="bla" disabled value="You Can't edit this">
+        <br> <br>
+        <label for="blaa">Readonly input: </label>
+        <input type="text" name="nothin'" id="blaa" readonly value="Read only here">
+        <br> <br>
+        <label for="feedback">Message: </label>
+        <br>
+        <textarea name="feedback" id="feedback" cols="50" rows="5" required placeholder="Write somthing..."></textarea>
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>

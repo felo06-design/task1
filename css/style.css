@@ -1,0 +1,57 @@
+*
+{      
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body
+{
+    height: 2000px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-left: 15px;
+
+}
+img{
+    width: 300px;
+    height: 300px;
+    margin-bottom: 50px;
+}
+h1,h2,h3
+{
+    text-transform: capitalize;
+}
+table
+{
+    width: 800px;
+    border: 1px solid black; 
+    border-collapse: collapse;
+}
+th 
+{
+    text-align: center;
+    background-color: lightgray;
+    border: 1px solid black; 
+    border-collapse: collapse;
+}
+td
+{
+    border: 1px solid black; 
+    border-collapse: collapse;
+}
+#country
+{
+    color: green;
+}
+#city
+{
+    color: blue;
+}
+button
+{
+    width: 70px;
+    height: 30px;
+    border: 0;
+    border-radius: 4px;
+    background-color: green;
+    color: white;
+}
